@@ -28,7 +28,7 @@ const pool = new Pool(
 pool
   .query(
     `CREATE TABLE IF NOT EXISTS messages (
-       ids SERIAL PRIMARY KEY,
+       id SERIAL PRIMARY KEY,
        name VARCHAR(50) NOT NULL,
        text VARCHAR(200) NOT NULL,
        created_at TIMESTAMPTZ DEFAULT NOW()
