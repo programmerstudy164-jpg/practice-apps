@@ -41,7 +41,7 @@
           p.textContent = m.text;
           const small = document.createElement("small");
           small.textContent = new Date(m.created_at).toLocaleString();
-          div.append(strong, p; small);
+          div.append(strong, p, small);
           list.appendChild(div);
         });
       } catch {
