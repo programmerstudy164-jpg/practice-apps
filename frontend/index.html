@@ -14,7 +14,7 @@
   </style>
 </head>
 <body>
-  <p id="version">Bersyon 2: na-deploy gamit ang CI/CD error ✅</p>
+  <p id="version">ADD MESSAGES ✅</p>
   <input id="name" placeholder="Pangalan" maxlength="50" />
   <input id="text" placeholder="Message" maxlength="200" />
   <button id="send">Ipadala</button>
@@ -25,7 +25,7 @@
     const list = document.getElementById("list");
     const status = document.getElementById("status");
 
-    // textContent ang gamit (hindi innerHTML) para iwas XSS
+    
     async function loadMessages() {
       try {
         const res = await fetch("/api/messages");
